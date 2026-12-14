@@ -1,5 +1,5 @@
-const STORED_PSWRD = "45d1561b5c15d613f470c036860a83e9dbdaf0aff4f3356f37ca7baec820e342";
-const STORED_LOGIN = "45d1561b5c15d613f470c036860a83e9dbdaf0aff4f3356f37ca7baec820e342";
+const STORED_PSWRD = "561bcbae772fb024db3c94ecf0508a56d493c7cb71efbd207c3e821f182a63ee";
+const STORED_LOGIN = "561bcbae772fb024db3c94ecf0508a56d493c7cb71efbd207c3e821f182a63ee";
 
 // Считает SHA-256 от строки и возвращает hex-строку
 async function sha256(text) {
