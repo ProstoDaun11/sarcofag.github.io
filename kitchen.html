@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Голоса. 2026 — Истории</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="page__bg" aria-hidden="true"></div>
+    <div class="page__photo page__photo--kitchen" aria-hidden="true"></div>
+
+    <header class="header">
+      <div class="header__controls">
+        <button type="button" class="burger-btn" aria-label="Меню" aria-expanded="false">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Звук">
+          <span class="icon-btn__speaker" aria-hidden="true"></span>
+        </button>
+        <a href="index.html" class="back-btn">
+          <span class="back-btn__arrow" aria-hidden="true">←</span>
+          <span class="back-btn__text">Назад</span>
+        </a>
+      </div>
+      <h1 class="header__title" data-text="САРКОФАГ. 2026">САРКОФАГ. 2026</h1>
+    </header>
+
+    <main class="stories">
+      <section class="stories__grid" id="stories-grid">
+        <!-- Карточка-шаблон -->
+        <article class="story-card" style="display: none;" id="story-template">
+          <h2 class="story-card__title">Заголовок</h2>
+          <p class="story-card__text">Текст...</p>
+          <div class="story-card__meta">
+            <span class="story-card__author">Аноним</span>
+            <span class="story-card__date">2026-01-01</span>
+          </div>
+          <div class="story-card__bg" aria-hidden="true"></div>
+        </article>
+      </section>
+    </main>
+
+    <a href="create.html" class="story-write">+ Написать свою историю</a>
+
+    <footer class="footer">
+      <span class="footer__copy">©Create by *** 2026</span>
+    </footer>
+  </div>
+  <nav class="burger-menu" id="burger-menu" aria-hidden="true">
+    <div class="burger-menu__content">
+      <a href="create.html" class="burger-menu__link">Написать историю</a>
+    </div>
+  </nav>
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <script src="script/menu.js"></script>
+  <script src="script/orientation.js"></script>
+  <script src="script/kitchen.js"></script>
+  <script src="script/animations.js"></script>
+</body>
+</html>

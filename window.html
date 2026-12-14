@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Саркофаг. 2026 — Окно</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="page__bg" aria-hidden="true"></div>
+    <div class="page__photo page__photo--window" aria-hidden="true"></div>
+
+    <header class="header">
+      <div class="header__controls">
+        <button type="button" class="burger-btn" aria-label="Меню" aria-expanded="false">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Звук">
+          <span class="icon-btn__speaker" aria-hidden="true"></span>
+        </button>
+        <a href="index.html" class="back-btn">
+          <span class="back-btn__arrow" aria-hidden="true">←</span>
+          <span class="back-btn__text">Назад</span>
+        </a>
+      </div>
+      <h1 class="header__title" data-text="САРКОФАГ. 2026">САРКОФАГ. 2026</h1>
+    </header>
+
+    <main class="page__content">
+      <article class="article-card">
+        <p class="article-card__text">
+          Средняя температура лета на 3°C выше нормы. Леса горят. Города
+          задыхаются. А ты сидишь в комнате и смотришь на это через стекло. Ты
+          уже не помнишь, когда в последний раз выходил без маски. Ты не один.
+          Но это не утешает
+        </p>
+        <div class="article-card__bg article-card__bg--window" aria-hidden="true"></div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__copy">©Create by *** 2026</span>
+    </footer>
+  </div>
+  <nav class="burger-menu" id="burger-menu" aria-hidden="true">
+    <div class="burger-menu__content">
+      <a href="create.html" class="burger-menu__link">Написать историю</a>
+      <a href="kitchen.html" class="burger-menu__link">Кухня</a>
+    </div>
+  </nav>
+  <div class="crt-overlay" aria-hidden="true"></div>
+    <script src="script/menu.js"></script>
+  <script src="script/orientation.js"></script>
+  <script src="script/animations.js"></script>
+</body>
+</html>

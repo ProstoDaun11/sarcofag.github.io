@@ -1,0 +1,89 @@
+
+.header__title {
+  position: relative;
+}
+
+.header__title::before,
+.header__title::after {
+  content: attr(data-text);
+  position: absolute;
+  top: -2%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0; 
+  pointer-events: none;
+}
+
+.header__title::before { color: #ff3b3b; z-index: -1; }
+.header__title::after  { color: #3bffe0; z-index: -2; }
+
+.header__title.is-glitching::before {
+  opacity: 0.8;
+  animation: glitch-anim 0.4s linear infinite;
+}
+.header__title.is-glitching::after {
+  opacity: 0.8;
+  animation: glitch-anim 0.4s linear infinite reverse;
+}
+
+@keyframes glitch-anim {
+  0%   { transform: translate(0); clip-path: inset(10% 0 80% 0); }
+  20%  { transform: translate(-7px, 5px); clip-path: inset(40% 0 40% 0); }
+  40%  { transform: translate(6px, -4px); clip-path: inset(80% 0 10% 0); }
+  60%  { transform: translate(-4px, -4px); clip-path: inset(20% 0 60% 0); }
+  80%  { transform: translate(6px, 4px); clip-path: inset(60% 0 30% 0); }
+  100% { transform: translate(0); clip-path: inset(10% 0 80% 0); }
+}
+
+.crt-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1488;
+  pointer-events: none; 
+  
+  background: radial-gradient(
+    circle,
+    rgba(0, 0, 0, 0) 60%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.crt-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 50%,
+    rgba(0, 0, 0, 0.15) 50% 
+  );
+  background-size: 100% 16px; 
+  animation: crt-flicker 0.8s infinite;
+}
+
+.crt-overlay::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 10%; 
+  background: var(--accent-for-old-tv);
+  
+  animation: move_down 8s linear infinite;
+}
+
+@keyframes crt-flicker {
+  0%   { opacity: 0.80; }
+  50%  { opacity: 1; }
+  100% { opacity: 0.80; }
+}
+
+@keyframes move_down {
+  0% { bottom: -150%; }
+  100% { bottom: 150%; }
+}

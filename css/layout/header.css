@@ -1,0 +1,137 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: var(--header-bg);
+  border-top: 1px solid #333;
+  backdrop-filter: blur(16px);
+  z-index: 28;
+  display: flex;
+  align-items: center;
+}
+
+.header__controls {
+  position: absolute;
+  top: 14px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 25px;
+  z-index: 29;
+}
+
+.header__title {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  color: var(--accent);
+  font-family: "Courier New", monospace;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 22px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  z-index: 30;
+}
+
+/* HAMBURGER */
+.burger-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px; /* Расстояние между полосками */
+  
+  width: 35px;
+  height: 25px;
+  background: transparent;
+  border: 1px solid var(--border-btn);
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 0;
+  transition: background-color 0.15s ease;
+}
+
+.burger-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ingredients */
+.burger-btn__line {
+  display: block;
+  width: 16px; 
+  height: 1px; 
+  background-color: var(--text-light, #fff);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.burger-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: var(--burger-bg);
+  z-index: 1487; /* Под CRT-эффектом, но над контентом */
+  
+
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  backdrop-filter: blur(3px); 
+}
+
+.burger-menu.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.burger-menu__content {
+  position: absolute;
+  top: 60px; 
+  left: 0;
+  height: calc(100vh - 60px);
+  width: 320px;
+  max-width: 80vw;
+  background: var(--burger-bg); 
+  border-right: 1px solid var(--accent, #8b795b);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  
+  transform: translateX(-100%);
+  transition: transform 0.3s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.burger-menu.is-open .burger-menu__content {
+  transform: translateX(0);
+}
+
+.burger-menu__link {
+  color: var(--text-light);
+  font-family: "Courier New", var(--default-font-family, monospace);
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.burger-menu__link:hover {
+  color: var(--accent, #8b795b);
+  padding-left: 8px; 
+}
+
+body.menu-open {
+  overflow: hidden; 
+}

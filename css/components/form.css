@@ -1,0 +1,41 @@
+.board {
+  position: relative;
+  width: min(1158px, calc(100% - 96px));
+  margin: 70px auto 60px;
+  padding: 0 40px 40px;
+  background: var(--paper-solid);
+  z-index: 2;
+}
+
+.board__decor {
+  position: relative;
+  width: calc(100% + 80px);
+  margin-left: -40px;
+  height: 38px;
+  background:
+    url("https://static.codia.ai/image/2026-10-09/Ea3YJunomd.png")
+      no-repeat left center / calc(100% - 86px) 100%,
+    url("https://static.codia.ai/image/2026-10-09/vkVwUpygBN.png")
+      no-repeat right center / 86px 100%;
+  pointer-events: none;
+}
+
+.story-form {
+  position: relative;
+  width: 100%;
+  padding-top: 32px;
+  z-index: 3;
+}
+
+.story-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 40px;
+  align-items: start;
+}
+
+.story-form__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

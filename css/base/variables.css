@@ -1,0 +1,28 @@
+:root {
+  --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+
+  --header-bg: rgba(0, 0, 0, 0.8);
+  --burger-bg: rgba(0, 0, 0, 0.8);
+  --text-light: #e5e5e5;
+  --text-white: #ffffff;
+  --text-dark: #111111;
+  --text-muted: #a9a9a9;
+  --text-soft: #aaaaaa;
+  --accent: #8b795b;
+  --accent-for-old-tv: rgba(139,121,91, 0.3);
+  --border: #444444;
+  --border-btn: #545454;
+  --paper: rgba(244, 239, 230, 0.67);
+  --paper-solid: #f4f0e6;
+
+  --slot-bg: rgba(255, 0, 0, 0.25);
+  --slot-border: rgba(255, 0, 0, 0.6);
+
+  --card-width: min(390px, 48vw);
+  --card-aspect: 813 / 491;
+  --card-text-size: 15.7px;
+  --card-text-line: 18.9px;
+}

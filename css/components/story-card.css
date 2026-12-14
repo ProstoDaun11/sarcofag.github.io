@@ -1,0 +1,119 @@
+.stories {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 48px);
+  margin-top: 48px;
+  padding: 40px 0 96px;
+  z-index: 2;
+}
+
+.stories__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 40px;
+  width: min(1234px, calc(100% - 80px));
+  margin: 0 auto;
+} 
+
+.story-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 407 / 250;
+  background: rgba(244, 239, 230, 0.67);
+  border: 1px solid var(--accent);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+.story-card__title {
+  position: relative;
+  width: 70%;
+  margin: 19.6% auto 0;
+  color: #1a1a1a;
+  font-family: "Courier New", var(--default-font-family);
+  font-size: 14.4px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 5;
+}
+
+.story-card__text {
+  position: relative;
+  width: 81%;
+  overflow-wrap: break-word;
+  margin: 6.4% auto 0;
+  color: #1a1a1a;
+  font-family: "Courier New", var(--default-font-family);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: left;
+  z-index: 6;
+}
+
+.story-card__meta {
+  position: absolute;
+  bottom: 8%;
+  left: 15%;
+  right: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 7;
+}
+
+.story-card__author,
+.story-card__date {
+  color: #545454;
+  font-family: Inter, var(--default-font-family);
+  font-size: 8px;
+  line-height: 11.2px;
+  white-space: nowrap;
+}
+
+.story-card__date {
+  font-size: 8.6px;
+}
+
+.story-card__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0.9;
+}
+
+.story-card__checkbox {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  z-index: 10; /* Чтобы был поверх фона и ссылок */
+}
+
+.story-card__bg--1 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--2 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--3 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--4 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--5 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--6 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--7 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--8 { background-image: url(../../Content/card_bg.png); }
+.story-card__bg--9 { background-image: url(../../Content/card_bg.png); }

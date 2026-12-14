@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Саркофаг. 2026</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+<div class="page">
+  <div class="page__bg" aria-hidden="true"></div>
+  <!-- Сцена комнаты (всегда 16:9) -->
+  <div class="room-stage">
+    <div class="page__photo page__photo--room" aria-hidden="true"></div>
+    <div class="room-layer">
+      <a href="kitchen.html" class="slot slot--1" aria-label="Кухня"></a>
+      <a href="window.html" class="slot slot--2" aria-label="Окно"></a>
+      <a href="phone.html" class="slot slot--3" aria-label="Телефон"></a>
+      <a href="chair.html" class="slot slot--4" aria-label="Кресло"></a>
+      <a href="bed.html" class="slot slot--5" aria-label="Кровать"></a>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header__controls">
+      <button type="button" class="burger-btn" aria-label="Меню" aria-expanded="false">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      <button type="button" class="icon-btn" aria-label="Звук">
+        <span class="icon-btn__speaker" aria-hidden="true"></span>
+      </button>
+    </div>
+    <h1 class="header__title" data-text="САРКОФАГ. 2026">САРКОФАГ. 2026</h1>
+  </header>
+  <footer class="footer">
+    <span class="footer__copy">©Create by *** 2026</span>
+  </footer>
+</div>
+  <nav class="burger-menu" id="burger-menu" aria-hidden="true">
+    <div class="burger-menu__content">
+      <a href="create.html" class="burger-menu__link">Написать историю</a>
+      <a href="kitchen.html" class="burger-menu__link">Кухня</a>
+    </div>
+  </nav>
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <script src="script/menu.js"></script>
+  <script src="script/orientation.js"></script>
+  <script src="script/animations.js"></script>
+</body>
+</html>

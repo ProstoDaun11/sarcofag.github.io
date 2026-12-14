@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Саркофаг. 2026 — Оставь след</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="page__bg" aria-hidden="true"></div>
+    <div class="page__photo page__photo--create" aria-hidden="true"></div>
+
+    <header class="header">
+      <div class="header__controls">
+        <button type="button" class="burger-btn" aria-label="Меню" aria-expanded="false">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Звук">
+          <span class="icon-btn__speaker" aria-hidden="true"></span>
+        </button>
+        <a href="index.html" class="back-btn">
+          <span class="back-btn__arrow" aria-hidden="true">←</span>
+          <span class="back-btn__text">Назад</span>
+        </a>
+      </div>
+      <h1 class="header__title" data-text="САРКОФАГ. 2026">САРКОФАГ. 2026</h1>
+      <button type="button" class="hidden-button" aria-label="Секретная кнопка">
+        <span class="hidden-btn" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <main class="board">
+      <div class="board__decor" aria-hidden="true"></div>
+        <form class="story-form" id="create-form">
+          <div class="story-form__grid">
+            <div class="story-form__fields">
+              
+              <div class="field">
+                <label class="field__label" for="story-author">Имя автора (опционально)</label>
+                <input id="story-author" name="author" type="text" class="field__input" placeholder="Оставь пустым...">
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="story-title">Название истории<span class="field__required"> *</span></label>
+                <input id="story-title" name="title" type="text" class="field__input" placeholder="О чём твоя история?" required>
+              </div>
+
+              <div class="field field--story">
+                <label class="field__label" for="story-text">Текст истории<span class="field__required"> *</span></label>
+                <textarea id="story-text" name="text" class="field__textarea" placeholder="Напиши то, что давно хотел сказать.." required></textarea>
+              </div>
+
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">Опубликовать историю</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__copy">©Create by *** 2026</span>
+    </footer>
+  </div>
+  <nav class="burger-menu" id="burger-menu" aria-hidden="true">
+    <div class="burger-menu__content">
+      <a href="kitchen.html" class="burger-menu__link">Кухня</a>
+    </div>
+  </nav>
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <script src="script/menu.js"></script>
+  <script src="script/orientation.js"></script>
+  <script src="script/create.js"></script>
+  <script src="script/animations.js"></script>
+</body>
+</html>
